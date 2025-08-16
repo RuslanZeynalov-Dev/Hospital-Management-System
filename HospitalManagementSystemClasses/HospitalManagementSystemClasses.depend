@@ -1,0 +1,97 @@
+# depslib dependency file v1.0
+1732298526 source:c:\users\ruslanzeynalov\desktop\hospitalnewclasses\hospitalmanagementsystemclasses\main.cpp
+	"includes.h"
+
+1732427476 c:\users\ruslanzeynalov\desktop\hospitalnewclasses\hospitalmanagementsystemclasses\includes.h
+	<iostream>
+	<string>
+	<vector>
+	<map>
+	<set>
+	<fstream>
+	<iomanip>
+	"functions.h"
+	"class.h"
+	"classFunctions.h"
+	"menu.h"
+
+1732655869 c:\users\ruslanzeynalov\desktop\hospitalnewclasses\hospitalmanagementsystemclasses\class.h
+
+1732654975 c:\users\ruslanzeynalov\desktop\hospitalnewclasses\hospitalmanagementsystemclasses\functions.h
+
+1732652548 c:\users\ruslanzeynalov\desktop\hospitalnewclasses\hospitalmanagementsystemclasses\menu.h
+
+1732657580 c:\users\ruslanzeynalov\desktop\hospitalnewclasses\hospitalmanagementsystemclasses\classfunctions.h
+
+1732298526 source:z:\home\ruslanzeynalov\masaüstü\hospitalnewclasses\hospitalmanagementsystemclasses\main.cpp
+	"includes.h"
+
+1732427476 z:\home\ruslanzeynalov\masaüstü\hospitalnewclasses\hospitalmanagementsystemclasses\includes.h
+	<iostream>
+	<string>
+	<vector>
+	<map>
+	<set>
+	<fstream>
+	<iomanip>
+	"functions.h"
+	"class.h"
+	"classFunctions.h"
+	"menu.h"
+
+1732451560 z:\home\ruslanzeynalov\masaüstü\hospitalnewclasses\hospitalmanagementsystemclasses\functions.h
+
+1732519369 z:\home\ruslanzeynalov\masaüstü\hospitalnewclasses\hospitalmanagementsystemclasses\class.h
+
+1732518878 z:\home\ruslanzeynalov\masaüstü\hospitalnewclasses\hospitalmanagementsystemclasses\classfunctions.h
+
+1732519357 z:\home\ruslanzeynalov\masaüstü\hospitalnewclasses\hospitalmanagementsystemclasses\menu.h
+
+1732298526 source:c:\users\ruslanzeynalov\desktop\hospitalnewclassesson\hospitalmanagementsystemclasses\main.cpp
+	"includes.h"
+
+1732427476 c:\users\ruslanzeynalov\desktop\hospitalnewclassesson\hospitalmanagementsystemclasses\includes.h
+	<iostream>
+	<string>
+	<vector>
+	<map>
+	<set>
+	<fstream>
+	<iomanip>
+	"functions.h"
+	"class.h"
+	"classFunctions.h"
+	"menu.h"
+
+1732654975 c:\users\ruslanzeynalov\desktop\hospitalnewclassesson\hospitalmanagementsystemclasses\functions.h
+
+1732657672 c:\users\ruslanzeynalov\desktop\hospitalnewclassesson\hospitalmanagementsystemclasses\class.h
+
+1732686770 c:\users\ruslanzeynalov\desktop\hospitalnewclassesson\hospitalmanagementsystemclasses\classfunctions.h
+
+1732652548 c:\users\ruslanzeynalov\desktop\hospitalnewclassesson\hospitalmanagementsystemclasses\menu.h
+
+1732298526 source:c:\users\rz\desktop\hospitalnewclassesson2\hospitalnewclassesson\hospitalmanagementsystemclasses\main.cpp
+	"includes.h"
+
+1732427476 c:\users\rz\desktop\hospitalnewclassesson2\hospitalnewclassesson\hospitalmanagementsystemclasses\includes.h
+	<iostream>
+	<string>
+	<vector>
+	<map>
+	<set>
+	<fstream>
+	<iomanip>
+	"functions.h"
+	"class.h"
+	"classFunctions.h"
+	"menu.h"
+
+1732654975 c:\users\rz\desktop\hospitalnewclassesson2\hospitalnewclassesson\hospitalmanagementsystemclasses\functions.h
+
+1734194376 c:\users\rz\desktop\hospitalnewclassesson2\hospitalnewclassesson\hospitalmanagementsystemclasses\class.h
+
+1734194085 c:\users\rz\desktop\hospitalnewclassesson2\hospitalnewclassesson\hospitalmanagementsystemclasses\classfunctions.h
+
+1734193825 c:\users\rz\desktop\hospitalnewclassesson2\hospitalnewclassesson\hospitalmanagementsystemclasses\menu.h
+
